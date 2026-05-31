@@ -18,7 +18,7 @@ public class Practicadecamposemana2 {
         // Resultados finales
         System.out.println("Precio: " + precio);
         System.out.println("IGV (18%): " + igv);
-        System.out.println("Total a pagar: " + total);
+        System.out.println("Total final con IGV: " + total);
         
         teclado.close();
     }
